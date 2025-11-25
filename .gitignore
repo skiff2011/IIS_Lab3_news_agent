@@ -1,0 +1,53 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Local configuration files
+*.keystore
+*.jks
+*.keystore.properties
+
+# Android Studio
+.idea/
+
+# Kotlin/Java
+out/
+bin/
+
+# Android/IntelliJ
+captures/
+.externalNativeBuild/
+
+# Logs
+*.log
+
+# APK / AAB / signing outputs
+*.apk
+*.aab
+
+**/build/
+
+# Jetpack Compose compiler artifacts
+compose-compiler-cache/
+
+
+# Generated
+generated/
